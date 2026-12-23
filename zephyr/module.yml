@@ -1,4 +1,7 @@
 name: roBa
 build:
+  cmake: pmw3610-diag
+  kconfig: pmw3610-diag/Kconfig
   settings:
     board_root: .
+    dts_root: pmw3610-diag
