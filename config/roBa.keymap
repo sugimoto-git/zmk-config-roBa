@@ -37,8 +37,8 @@
         layers = <5>;
         input-processors = <
             &zip_xy_to_scroll_mapper
-            &zip_scroll_transform INPUT_TRANSFORM_Y_INVERT
-            &zip_scroll_scaler 1 10
+            &zip_scroll_transform INPUT_TRANSFORM_X_INVERT
+            &zip_scroll_scaler 1 15
         >;
     };
 };
@@ -91,7 +91,7 @@
         scroll_encoder: scroll_encoder {
             compatible = "zmk,behavior-sensor-rotate";
             #sensor-binding-cells = <0>;
-            bindings = <&msc SCRL_DOWN>, <&msc SCRL_UP>;
+            bindings = <&msc SCRL_UP>, <&msc SCRL_DOWN>;
             tap-ms = <20>; // must be longer than msc's 16ms tick
         };
 
