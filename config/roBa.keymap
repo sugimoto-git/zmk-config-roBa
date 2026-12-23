@@ -59,12 +59,6 @@
             require-prior-idle-ms = <125>;
         };
 
-        muhennkann {
-            bindings = <&to_layer_0 INT_MUHENKAN>;
-            key-positions = <11 10>;
-            require-prior-idle-ms = <125>;
-        };
-
         double_quotation {
             bindings = <&kp DOUBLE_QUOTES>;
             key-positions = <20 21>;
@@ -113,9 +107,9 @@
         default_layer {
             bindings = <
 &kp Q             &kp W         &kp E    &kp R           &kp T                                                    &kp Y        &kp U  &lt 5 I    &kp O    &kp P
-&kp A             &kp S         &lt 3 D  &kp F           &kp G  &kp TAB                         &kp QUESTION      &kp H        &kp J  &kp K      &kp L    &kp ENTER
+&kp A             &kp S         &lt 3 D  &kp F           &kp G  &kp TAB                         &kp MINUS         &kp H        &kp J  &kp K      &kp L    &kp ENTER
 &kp Z             &kp X         &kp C    &kp V           &kp B  &lt_to_layer_0 6 SEMICOLON      &lt 4 SLASH       &kp N        &kp M  &kp COMMA  &kp DOT  &kp BACKSPACE
-&kp LEFT_COMMAND  &kp LEFT_ALT  &kp TAB  &kp LEFT_SHIFT  &mo 1  &kp LC(SPACE)                   &kp LEFT_COMMAND  &lt 2 SPACE                             &lt 5 ESCAPE
+&kp LEFT_COMMAND  &kp LEFT_ALT  &kp LCTRL  &kp LEFT_SHIFT  &mo 1  &kp LANG2                       &mt LEFT_COMMAND LANG1  &lt 2 SPACE                             &lt 5 ESCAPE
             >;
 
             sensor-bindings = <&scroll_encoder>;
@@ -124,8 +118,8 @@
         FUNCTION {
             bindings = <
 &kp LS(NUMBER_1)  &kp LS(NUMBER_2)  &kp LS(NUMBER_3)  &kp LS(NUMBER_4)   &kp LS(N5)                            &kp PLUS        &kp PIPE              &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &kp EQUAL
-&kp SEMICOLON     &kp COLON         &kp SQT           &kp DOUBLE_QUOTES  &trans      &trans      &kp ASTERISK  &kp MINUS       &kp SLASH             &kp LEFT_BRACE        &kp RIGHT_BRACE        &trans
-&kp LS(NUMBER_6)  &kp LS(N7)        &kp LS(N8)        &kp LS(N9)         &kp TILDE   &trans      &kp SLASH     &kp UNDERSCORE  &kp NON_US_BACKSLASH  &kp LEFT_BRACKET      &kp RIGHT_BRACKET      &trans
+&kp SEMICOLON     &kp COLON         &kp SQT           &kp DOUBLE_QUOTES  &kp GRAVE      &trans      &kp ASTERISK  &kp MINUS       &kp SLASH             &kp LEFT_BRACE        &kp RIGHT_BRACE        &trans
+&kp LS(NUMBER_6)  &kp LS(N7)        &kp LS(N8)        &kp LS(N9)         &kp TILDE   &trans      &kp SLASH     &kp UNDERSCORE  &kp BACKSLASH         &kp LEFT_BRACKET      &kp RIGHT_BRACKET      &trans
 &trans            &trans            &trans            &trans             &trans      &trans      &trans        &trans                                                                             &trans
             >;
         };
@@ -142,7 +136,7 @@
         ARROW {
             bindings = <
 &kp LCTRL         &trans  &kp LA(LEFT_ARROW)  &kp LA(RIGHT_ARROW)  &trans                        &kp HOME            &kp LC(A)           &kp UP_ARROW      &kp LC(E)            &kp END
-&kp HOME          &trans  &mkp MB1            &mkp MB2             &mkp MB3  &trans      &trans  &trans              &kp LEFT_ARROW      &kp DOWN_ARROW    &kp RIGHT_ARROW      &trans
+&kp HOME          &mkp MB1  &trans              &mkp MB2             &mkp MB3  &trans      &trans  &trans              &kp LEFT_ARROW      &kp DOWN_ARROW    &kp RIGHT_ARROW      &trans
 &kp LEFT_COMMAND  &trans  &mkp MB4            &mkp MB5             &mkp MB3  &trans      &trans  &kp LC(LEFT_ARROW)  &kp LC(DOWN_ARROW)  &kp LC(UP_ARROW)  &kp LC(RIGHT_ARROW)  &trans
 &trans            &trans  &trans              &trans               &trans    &trans      &trans  &trans                                                                         &trans
             >;
@@ -171,7 +165,7 @@
 &trans  &trans        &trans        &trans        &trans                           &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2  &bt BT_SEL 3  &bt BT_SEL 4
 &trans  &trans        &trans        &trans        &trans  &trans      &trans       &trans        &trans        &trans        &trans        &trans
 &trans  &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &trans  &trans      &bootloader  &trans        &trans        &trans        &trans        &bt BT_CLR
-&trans  &trans        &trans        &trans        &trans  &trans      &trans       &trans                                                  &bt BT_CLR_ALL
+&trans  &trans        &trans        &trans        &trans  &trans      &trans       &trans                                                  &none         
             >;
         };
     };
