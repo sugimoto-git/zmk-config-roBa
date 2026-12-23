@@ -32,13 +32,18 @@
     // };
 };
 
+// Encoder: one wheel step per 60 degrees (default setting was 10 per rotation).
+&sensors {
+    triggers-per-rotation = <6>;
+};
+
 &trackball_listener {
     scroller {
         layers = <5>;
         input-processors = <
             &zip_xy_to_scroll_mapper
             &zip_scroll_transform INPUT_TRANSFORM_X_INVERT
-            &zip_scroll_scaler 1 15
+            &zip_scroll_scaler 1 25
         >;
     };
 };
