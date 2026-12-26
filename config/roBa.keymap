@@ -94,6 +94,16 @@
             tap-ms = <20>; // must be longer than msc's 16ms tick
         };
 
+        // Mouse layer K: tap = middle click, hold = scroll with the ball.
+        scroll_or_click: scroll_or_click {
+            compatible = "zmk,behavior-hold-tap";
+            bindings = <&mo>, <&mkp>;
+
+            #binding-cells = <2>;
+            tapping-term-ms = <200>;
+            flavor = "tap-preferred";
+        };
+
         lt_to_layer_0: lt_to_layer_0 {
             compatible = "zmk,behavior-hold-tap";
             label = "LAYER_TAP_TO_0";
@@ -111,8 +121,8 @@
 
         default_layer {
             bindings = <
-&kp Q             &kp W         &kp E    &kp R           &kp T                                                    &kp Y        &kp U  &lt 5 I    &kp O    &kp P
-&kp A             &kp S         &lt 3 D  &kp F           &kp G  &kp TAB                         &kp MINUS         &kp H        &kp J  &kp K      &kp L    &kp ENTER
+&kp Q             &kp W         &kp E    &kp R           &kp T                                                    &kp Y        &kp U  &kp I      &kp O    &kp P
+&kp A             &kp S         &lt 3 D  &kp F           &kp G  &kp TAB                         &kp MINUS         &kp H        &kp J  &lt 5 K      &kp L    &kp ENTER
 &kp Z             &kp X         &kp C    &kp V           &kp B  &lt_to_layer_0 6 SEMICOLON      &lt 4 SLASH       &kp N        &kp M  &kp COMMA  &kp DOT  &kp BACKSPACE
 &kp LEFT_COMMAND  &kp LEFT_ALT  &kp LCTRL  &kp LEFT_SHIFT  &mo 1  &mt LEFT_CONTROL LANG2                       &mt LEFT_COMMAND LANG1  &lt 2 SPACE                             &lt 5 ESCAPE
             >;
@@ -150,7 +160,7 @@
         MOUSE {
             bindings = <
 &trans  &trans  &trans  &trans  &trans                      &trans  &trans    &trans    &trans    &trans
-&trans  &trans  &trans  &trans  &trans  &trans      &trans  &trans  &mkp MB1  &mkp MB3  &mkp MB2  &trans
+&trans  &trans  &trans  &trans  &trans  &trans      &trans  &trans  &mkp MB1  &scroll_or_click 5 MB3  &mkp MB2  &trans
 &trans  &trans  &trans  &trans  &trans  &trans      &trans  &trans  &trans    &trans    &trans    &trans
 &trans  &trans  &trans  &trans  &trans  &trans      &trans  &trans                                &trans
             >;
