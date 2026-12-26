@@ -114,7 +114,7 @@
 &kp Q             &kp W         &kp E    &kp R           &kp T                                                    &kp Y        &kp U  &lt 5 I    &kp O    &kp P
 &kp A             &kp S         &lt 3 D  &kp F           &kp G  &kp TAB                         &kp MINUS         &kp H        &kp J  &kp K      &kp L    &kp ENTER
 &kp Z             &kp X         &kp C    &kp V           &kp B  &lt_to_layer_0 6 SEMICOLON      &lt 4 SLASH       &kp N        &kp M  &kp COMMA  &kp DOT  &kp BACKSPACE
-&kp LEFT_COMMAND  &kp LEFT_ALT  &kp LCTRL  &kp LEFT_SHIFT  &mo 1  &kp LANG2                       &mt LEFT_COMMAND LANG1  &lt 2 SPACE                             &lt 5 ESCAPE
+&kp LEFT_COMMAND  &kp LEFT_ALT  &kp LCTRL  &kp LEFT_SHIFT  &mo 1  &mt LEFT_CONTROL LANG2                       &mt LEFT_COMMAND LANG1  &lt 2 SPACE                             &lt 5 ESCAPE
             >;
 
             sensor-bindings = <&scroll_encoder>;
@@ -141,7 +141,7 @@
         ARROW {
             bindings = <
 &kp LCTRL         &trans  &kp LA(LEFT_ARROW)  &kp LA(RIGHT_ARROW)  &trans                        &kp HOME            &kp LC(A)           &kp UP_ARROW      &kp LC(E)            &kp END
-&kp HOME          &mkp MB1  &trans              &mkp MB2             &mkp MB3  &trans      &trans  &trans              &kp LEFT_ARROW      &kp DOWN_ARROW    &kp RIGHT_ARROW      &trans
+&kp HOME          &mkp MB1  &trans              &mkp MB2             &mkp MB3  &trans      &kp LC(LS(TAB))  &kp LC(TAB)              &kp LEFT_ARROW      &kp DOWN_ARROW    &kp RIGHT_ARROW      &trans
 &kp LEFT_COMMAND  &trans  &mkp MB4            &mkp MB5             &mkp MB3  &trans      &trans  &kp LC(LEFT_ARROW)  &kp LC(DOWN_ARROW)  &kp LC(UP_ARROW)  &kp LC(RIGHT_ARROW)  &trans
 &trans            &trans  &trans              &trans               &trans    &trans      &trans  &trans                                                                         &trans
             >;
