@@ -147,7 +147,7 @@
             bindings = <
 &kp Q             &kp W         &kp E    &kp R           &kp T                                                    &kp Y        &kp U  &kp I      &kp O    &kp P
 &kp A             &kp S         &lt 3 D  &kp F           &kp G  &kp TAB                         &kp MINUS         &kp H        &kp J  &lt 5 K      &kp L    &kp ENTER
-&kp Z             &kp X         &kp C    &kp V           &kp B  &lt_to_layer_0 6 SEMICOLON      &lt 4 SLASH       &kp N        &kp M  &kp COMMA  &kp DOT  &kp BACKSPACE
+&kp Z             &kp X         &kp C    &kp V           &lt 4 SLASH  &lt_to_layer_0 6 SEMICOLON      &kp B             &kp N        &kp M  &kp COMMA  &kp DOT  &kp BACKSPACE
 &kp LEFT_COMMAND  &kp LEFT_ALT  &kp LCTRL  &kp LEFT_SHIFT  &mo 1  &cmd_window 0 LANG2                          &mt LEFT_COMMAND LANG1  &lt 2 SPACE                             &lt 5 ESCAPE
             >;
 
