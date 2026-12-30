@@ -200,7 +200,7 @@
         ARROW {
             bindings = <
 &kp LCTRL         &trans  &kp LA(LEFT_ARROW)  &kp LA(RIGHT_ARROW)  &trans                        &kp HOME            &kp LC(A)           &kp UP_ARROW      &kp LC(E)            &kp END
-&kp HOME          &mkp MB1  &trans              &mkp MB2             &mkp MB3  &trans      &kp LC(LS(TAB))  &kp LC(TAB)              &kp LEFT_ARROW      &kp DOWN_ARROW    &kp RIGHT_ARROW      &trans
+&kp HOME          &mkp MB1  &trans              &mkp MB4             &mkp MB5  &trans      &kp LC(LS(TAB))  &kp LC(TAB)              &kp LEFT_ARROW      &kp DOWN_ARROW    &kp RIGHT_ARROW      &trans
 &kp LEFT_COMMAND  &trans  &mkp MB4            &mkp MB5             &mkp MB3  &trans      &trans  &kp LC(LEFT_ARROW)  &kp LC(DOWN_ARROW)  &kp LC(UP_ARROW)  &kp LC(RIGHT_ARROW)  &trans
 &trans            &trans  &trans              &trans               &trans    &trans      &trans  &trans                                                                         &trans
             >;
